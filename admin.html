@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin - Dapur Sahda</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <nav>
+      <ul class="nav-links left"><li><a href="index.html">Home</a></li></ul>
+      <a href="index.html" class="logo-link"><img src="assets/images/logo.png" class="logo" alt="Logo"></a>
+      <ul class="nav-links right"><li><a href="menu.html">Menu</a></li></ul>
+    </nav>
+  </header>
+
+  <main class="admin-container">
+    <h2>Admin Dashboard — CRUD Produk</h2>
+
+    <!-- Form Create / Edit -->
+    <section class="form-section">
+      <h3 id="formTitle">Tambah Produk Baru</h3>
+      <form id="productForm">
+        <input type="text" id="prodName" placeholder="Nama Produk" required />
+        <input type="text" id="prodCategory" placeholder="Kategori (kue-kering / keripik)" required />
+        <input type="number" id="prodStock" placeholder="Stok" required min="0" />
+        <button type="submit" class="btn-primary-1" id="saveBtn">Simpan</button>
+        <button type="button" id="cancelEdit" style="display:none;">Batal Edit</button>
+      </form>
+    </section>
+
+    <!-- List produk -->
+    <section>
+      <h3>Daftar Produk</h3>
+      <div id="adminProductList" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><p class="footer-copy">Dapur Sahda © 2026</p></footer>
+
+  <!-- scripts: auth -> data -> admin -->
+  <script src="js/auth.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

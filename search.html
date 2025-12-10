@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pencarian Produk | Dapur Sahda</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* --- styling ringan khusus halaman search --- */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #fbf7f2;
+    }
+
+    /* NAVBAR */
+    header {
+      background-color: #55749f;
+      padding: 15px 0;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 85%;
+      margin: 0 auto;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .logo {
+      width: 90px;
+      cursor: pointer;
+    }
+
+    /* SEARCH PAGE CONTENT */
+    .search-page {
+      padding: 50px 5%;
+      text-align: center;
+    }
+
+    .search-page h2 {
+      color: #55749f;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    .controls input,
+    .controls select {
+      padding: 10px 15px;
+      border: 1px solid #8fbfd3;
+      border-radius: 6px;
+      font-size: 15px;
+      outline: none;
+      background: #fff;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 10px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .no-result {
+      color: #777;
+      font-style: italic;
+      margin-top: 20px;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #55749f;
+      color: #fff;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+      nav ul {
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- navbar -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+      </ul>
+
+      <a href="index.html">
+        <img src="assets/images/logo.png" alt="Logo Dapur Sahda" class="logo">
+      </a>
+
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="search.html" class="active">Search</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- search -->
+  <section class="search-page">
+    <h2>Pencarian Produk Dapur Sahda</h2>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Cari produk...">
+      <select id="filterCategory">
+        <option value="semua">Semua Kategori</option>
+        <option value="kue-kering">Kue Kering</option>
+        <option value="keripik">Keripik</option>
+      </select>
+      <select id="sortSelect">
+        <option value="none">Urutkan</option>
+        <option value="az">A - Z</option>
+        <option value="za">Z - A</option>
+      </select>
+    </div>
+
+    <div id="searchResults" class="product-grid"></div>
+  </section>
+
+  <!-- footer -->
+  <footer>
+    <p>© 2026 Dapur Sahda. All Rights Reserved.</p>
+  </footer>
+
+  <!-- script -->
+  <script src="js/search.js"></script>
+</body>
+</html>

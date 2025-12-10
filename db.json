@@ -1,0 +1,11 @@
+{
+  "products": [
+    { "id": 1, "name": "Nastar", "category": "kue-kering", "stock": 40 },
+    { "id": 2, "name": "Kastengel", "category": "kue-kering", "stock": 35 },
+    { "id": 3, "name": "Putri Salju", "category": "kue-kering", "stock": 50 },
+    { "id": 4, "name": "Sagu Keju", "category": "kue-kering", "stock": 25 },
+    { "id": 5, "name": "Peyek Kacang", "category": "keripik", "stock": 30 },
+    { "id": 6, "name": "Stik Keju", "category": "keripik", "stock": 45 },
+    { "id": 7, "name": "Keripik Bawang", "category": "keripik", "stock": 20 }
+  ]
+}

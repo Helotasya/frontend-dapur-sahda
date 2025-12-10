@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu | Dapur Sahda</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <nav>
+      <ul class="nav-links left">
+        <li><a href="login.html" id="authLink">Login</a></li>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+
+      <a href="index.html" class="logo-link">
+        <img src="assets/images/logo.png" class="logo" alt="Dapur Sahda Logo">
+      </a>
+
+      <ul class="nav-links right">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="search.html">Search</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="menu-container">
+    <h2>Menu Dapur Sahda</h2>
+    <div style="text-align:right; margin:10px;">
+      <a href="cart.html">
+        <button class="cart-btn">🛒 Lihat Keranjang</button>
+      </a>
+    </div>
+    <div id="productContainer" class="product-grid"></div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-copy">Dapur Sahda © 2026</p>
+  </footer>
+
+  <!-- urutan script: auth -> data -> products -->
+  <script src="js/auth.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+
+</html>

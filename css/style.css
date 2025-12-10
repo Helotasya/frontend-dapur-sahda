@@ -1,0 +1,264 @@
+/* global */
+*{box-sizing:border-box;margin:0;padding:0;font-family:Poppins,system-ui,Arial}
+body{background:#FBF7F2;color:#222}
+a{color:inherit}
+.navbar{display:flex;justify-content:center;align-items:center;padding:12px 40px;background:#FBF7F2;border-bottom:1px solid #eee}
+nav{display:flex;align-items:center;justify-content:space-between;width:100%}
+.nav-links{display:flex;gap:18px;list-style:none;align-items:center}
+.nav-links a{color:#55749F;text-decoration:none;font-weight:600}
+.logo{width:80px;height:auto}
+
+/* hero */
+.hero{height:60vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:#e9f2f5}
+.hero-text h1{font-size:28px;margin-bottom:12px;color:#55749F}
+.btn-primary{position:relative;top:30px;background:#8FBFD3;color:#fff;margin-top:20px;padding:10px 18px;border-radius:8px;text-decoration:none;border:none;cursor:pointer}
+.btn-primary:hover{background:#55749F}
+.btn-primary-1{background:#8FBFD3;color:#fff;margin-top:20px;padding:10px 18px;border-radius:8px;text-decoration:none;border:none;cursor:pointer}
+.btn-primary-1:hover{background:#55749F}
+
+/* menu / product grid */
+.menu-container,.admin-container{padding:28px}
+.menu-container h2,.admin-container h2{color:#55749F;margin-bottom:18px}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.card{background:#fff;padding:14px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.06)}
+.card h3{color:#55749F;margin-bottom:8px}
+.card p{color:#666;font-size:14px;margin-bottom:6px}
+
+/* auth */
+.auth-container{max-width:420px;margin:40px auto;padding:20px;text-align:center}
+.auth-container input{width:100%;padding:10px;margin:8px 0;border-radius:6px;border:1px solid #ddd}
+
+/* admin form */
+.form-section{background:#fff;padding:14px;border-radius:8px;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,0,0,0.06)}
+.form-section input{width:100%;padding:8px;margin:8px 0;border-radius:6px;border:1px solid #ddd}
+#cancelEdit{background:#eee;border:none;padding:8px 12px;border-radius:6px;margin-left:8px;cursor:pointer}
+
+/* footer */
+.footer{padding:18px;text-align:center;border-top:1px solid #eee;margin-top:30px}
+.footer-copy{color:#8FBFD3}
+
+/* responsive */
+@media(max-width:720px){
+  .nav-links{gap:10px}
+  .logo{width:64px}
+  .product-grid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+}
+
+.search-page{
+  padding:40px;
+  text-align:center;
+}
+
+.search-page h2{
+  color:#55749F;
+  margin-bottom:20px;
+}
+
+.no-result{
+  text-align:center;
+  color:#888;
+  font-style:italic;
+  margin-top:30px;
+}
+
+/* info pages about n contact */
+.info-container {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  color: #333;
+  line-height: 1.8;
+  transition: all 0.3s ease;
+}
+
+.info-container:hover {
+  box-shadow: 0 5px 16px rgba(0,0,0,0.12);
+}
+
+.info-container h2 {
+  color: #55749F;
+  font-size: 26px;
+  margin-bottom: 18px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.info-container p {
+  margin-bottom: 16px;
+  text-align: justify;
+  font-size: 15.5px;
+  color: #444;
+}
+
+/* list contact halaman  */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+  border-top: 1px solid #BAE1E3;
+  padding-top: 15px;
+}
+
+.contact-list li {
+  margin: 10px 0;
+  font-size: 15px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-list strong {
+  color: #55749F;
+  min-width: 100px;
+}
+
+.contact-list a {
+  color: #8FBFD3;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.contact-list a:hover {
+  color: #55749F;
+  text-decoration: underline;
+}
+
+/* tombol admin */
+.card .btn-view,
+.card .btn-edit,
+.card .btn-delete {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Warna masing-masing tombol */
+.card .btn-view {
+  background-color: #8FBFD3;  /* biru pastel */
+  color: white;
+}
+
+.card .btn-edit {
+  background-color: #55749F;  /* biru tua */
+  color: white;
+}
+
+.card .btn-delete {
+  background-color: #FF6B6B;  /* merah coral */
+  color: white;
+}
+
+/* Hover efek biar interaktif */
+.card .btn-view:hover {
+  background-color: #BAE1E3;
+  color: #000;
+  transform: scale(1.05);
+}
+
+.card .btn-edit:hover {
+  background-color: #6B8AB4;
+  transform: scale(1.05);
+}
+
+.card .btn-delete:hover {
+  background-color: #FF8787;
+  transform: scale(1.05);
+}
+
+/* Tambahan biar tombol sejajar */
+.card div {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #BAE1E3;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* ==== CART PAGE STYLE ==== */
+.cart-container {
+  width: 90%;
+  margin: 30px auto;
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.cart-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.cart-container th, .cart-container td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.cart-container th {
+  background-color: #f8b500;
+  color: white;
+}
+
+.cart-container button {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cart-container button:hover {
+  background-color: #e63946;
+}
+
+.cart-container h2 {
+  text-align: center;
+  color: #333;
+}
+
+#total-price {
+  text-align: right;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #333;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 1000;
+}
+.toast.show {
+  opacity: 1;
+}

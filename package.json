@@ -1,0 +1,15 @@
+{
+  "name": "dapursahda",
+  "version": "1.0.0",
+  "description": "Project CRUD & Search Dapur Sahda",
+  "main": "index.js",
+  "scripts": {
+    "server": "json-server --watch db.json --port 3000"
+  },
+  "keywords": [],
+  "author": "Sahda",
+  "license": "ISC",
+  "devDependencies": {
+    "json-server": "^1.0.0"
+  }
+}
